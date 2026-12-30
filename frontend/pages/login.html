@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>系统登录</title>
+    <link rel="stylesheet" href="../css/style.css?v=20261112-user-profile">
+    <link rel="stylesheet" href="../css/login.css?v=20261112">
+</head>
+
+<body data-page="login">
+    <main class="login-shell">
+      <section class="login-story"><a class="login-brand" href="login.html"><span class="brand-mark">仁</span><span>仁心医院<small>智慧医疗工作空间</small></span></a><div><p class="login-eyebrow">CARE CONNECTS US</p><h1>让诊疗更有序，<br>让协作更从容。</h1><p>患者档案、门诊流程与医疗知识，<br>在一个工作空间里连接。</p><div class="login-features"><span>患者与诊疗</span><span>业务与统计</span><span>AI 辅助</span></div></div><p class="login-footnote">仁心 · 专注每一次诊疗</p></section>
+      <section class="login-form-area"><div class="login-form-card"><p class="login-eyebrow">欢迎回来</p><h2>登录医疗工作台</h2><p class="login-description">使用系统账号登录，继续今天的工作。</p>
+            <form id="login-form">
+                <div class="field"><label for="login-username">账号</label><input id="login-username" name="username" value="admin" autocomplete="username" maxlength="50" required></div>
+                <div class="field"><label for="login-password">密码</label><div class="login-password"><input id="login-password" name="password" type="password" value="admin" autocomplete="current-password" maxlength="100" required><button id="toggle-password" type="button" aria-label="显示密码" aria-pressed="false">显示</button></div></div>
+                <p id="login-result" role="status" aria-live="polite"></p><button id="login-submit" class="btn btn-primary" type="submit">登录系统 →</button>
+            </form>
+            <p class="login-demo">教学演示已预填 admin / admin，也可以使用其他已创建的账号。</p>
+        </div></section>
+    </main>
+    <script src="../js/api.js"></script>
+    <script src="../js/login.js?v=20261112"></script>
+</body>
+
+</html>

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>语音医疗助手 · 仁心医院</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/multimodal.css" />
+  </head>
+  <body class="mm-page" data-page="mm_voice">
+    <div class="page-root">
+      <section class="mm-hero">
+        <div>
+          <span class="mm-eyebrow">仁心医院 / 多模态辅助</span>
+          <h1>说出问题，让沟通更自然</h1>
+          <p>录音或上传音频，确认转写内容，再交给医疗助手继续交流。</p>
+        </div>
+        <div class="mm-number" aria-hidden="true">14</div>
+      </section>
+      <div class="mm-steps">
+        <span>01 · 录音或上传</span><span>02 · 核对转写</span
+        ><span>03 · 对话与朗读</span>
+      </div>
+      <div class="mm-grid">
+        <div class="mm-stack">
+          <section class="mm-panel">
+            <h2>声音输入</h2>
+            <p class="mm-sub">
+              浏览器录音最长 3 分钟；上传音频最长 5 分钟、20 MB。支持 WAV / MP3
+              / M4A / OGG / WEBM。
+            </p>
+            <div class="mm-upload">
+              <button id="mm-record" type="button" class="mm-btn">
+                开始录音</button
+              ><label
+                >也可以选择音频文件<input
+                  id="mm-audio-file"
+                  type="file"
+                  accept=".wav,.mp3,.m4a,.ogg,.webm" /></label
+              ><audio id="mm-audio-preview" controls hidden></audio
+              ><button id="mm-asr" class="mm-btn primary" type="button">
+                转写为文字
+              </button>
+            </div>
+            <div id="mm-voice-status" class="mm-status" role="status"></div>
+          </section>
+          <section class="mm-panel">
+            <h2>核对转写</h2>
+            <p class="mm-sub">
+              请重点核对人名、医学术语、数字和单位。当前转写不区分说话人。
+            </p>
+            <label
+              >可编辑的转写内容<textarea
+                id="mm-transcript"
+                rows="8"
+                maxlength="6000"
+                placeholder="转写内容将出现在这里，也可以直接输入文字。"
+              ></textarea>
+            </label>
+            <div class="mm-inline">
+              <label
+                >咨询能力<select id="mm-mode">
+                  <option value="triage">语音问诊 / 辅助分诊</option>
+                  <option value="record">医生口述 / 病历草稿</option>
+                  <option value="assistant">医疗助手 / 业务查询</option>
+                </select></label
+              ><label
+                >关联患者<select id="mm-patient">
+                  <option value="">不关联患者</option>
+                </select></label
+              >
+            </div>
+            <label class="mm-check"
+              ><input
+                type="checkbox"
+                id="mm-confirmed"
+              />我已核对转写内容</label
+            >
+            <div class="mm-actions">
+              <button id="mm-send-transcript" class="mm-btn primary">
+                确认并发送给助手</button
+              ><button id="mm-read-transcript" class="mm-btn">试听文字</button>
+            </div>
+            <div id="mm-transcript-player"></div>
+          </section>
+        </div>
+        <section class="mm-panel">
+          <h2>医疗对话</h2>
+          <p class="mm-sub">
+            可继续补充信息，或朗读助手回答；语音播放失败不影响文字记录。
+          </p>
+          <div id="mm-chat"></div>
+        </section>
+      </div>
+      <div id="mm-config" class="mm-config"></div>
+    </div>
+    <script src="../js/api.js"></script>
+    <script src="../js/layout.js"></script>
+    <script src="../js/mm-common.js"></script>
+    <script src="../js/mm-voice.js"></script>
+    <script src="../js/mm-navigation.js"></script>
+  </body>
+</html>

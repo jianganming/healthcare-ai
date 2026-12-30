@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>报告图像解读 · 仁心医院</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/multimodal.css" />
+  </head>
+  <body class="mm-page" data-page="mm_reports">
+    <div class="page-root">
+      <section class="mm-hero">
+        <div>
+          <span class="mm-eyebrow">仁心医院 / 多模态辅助</span>
+          <h1>把报告看清楚，再一起讨论</h1>
+          <p>上传报告图片或 PDF，逐项核对识别内容，关联患者后继续咨询。</p>
+        </div>
+        <div class="mm-number" aria-hidden="true">13</div>
+      </section>
+      <div class="mm-steps">
+        <span>01 · 上传原件</span><span>02 · 核对结果</span
+        ><span>03 · 交流与病历草稿</span>
+      </div>
+      <div class="mm-grid">
+        <div class="mm-stack">
+          <section class="mm-panel">
+            <h2>导入报告</h2>
+            <p class="mm-sub">
+              PNG / JPG / WEBP / PDF，单个文件 20 MB 以内，报告最多 4 页。
+            </p>
+            <form id="mm-report-upload" class="mm-upload">
+              <label
+                >报告原件<input
+                  id="mm-file"
+                  type="file"
+                  accept=".png,.jpg,.jpeg,.webp,.pdf"
+                  required /></label
+              ><button id="mm-read" class="mm-btn primary">识别报告</button>
+            </form>
+            <div id="mm-report-status" class="mm-status" role="status"></div>
+            <label
+              >关联患者<select id="mm-patient">
+                <option value="">正在读取患者</option>
+              </select></label
+            >
+          </section>
+          <section class="mm-panel">
+            <h2>我的报告</h2>
+            <p class="mm-sub">点击记录可以继续核对与交流。</p>
+            <div id="mm-report-list" class="mm-list"></div>
+          </section>
+        </div>
+        <div class="mm-stack">
+          <section class="mm-panel">
+            <h2>识别与核对</h2>
+            <div id="mm-report-result">
+              <div class="mm-empty">
+                识别结果将在这里展示。<br />先核对，再让助手整理和解释。
+              </div>
+            </div>
+          </section>
+          <section class="mm-panel">
+            <h2>围绕报告交流</h2>
+            <p class="mm-sub">辅助解释与病历草稿，正式病历须由医生确认。</p>
+            <div id="mm-chat"></div>
+          </section>
+        </div>
+      </div>
+      <div id="mm-config" class="mm-config"></div>
+    </div>
+    <script src="../js/api.js"></script>
+    <script src="../js/layout.js"></script>
+    <script src="../js/mm-common.js"></script>
+    <script src="../js/mm-reports.js"></script>
+    <script src="../js/mm-navigation.js"></script>
+  </body>
+</html>

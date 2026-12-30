@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>多媒体宣教 · 仁心医院</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/multimodal.css" />
+  </head>
+  <body class="mm-page" data-page="mm_education">
+    <div class="page-root">
+      <section class="mm-hero">
+        <div>
+          <span class="mm-eyebrow">仁心医院 / 多模态辅助</span>
+          <h1>把可靠知识，变成易懂的内容</h1>
+          <p>从图文知识库生成脚本，经人工核对后制作海报、语音和宣教视频。</p>
+        </div>
+        <div class="mm-number" aria-hidden="true">16</div>
+      </section>
+      <div class="mm-steps">
+        <span>01 · 确定主题</span><span>02 · 核对脚本</span
+        ><span>03 · 生成与下载</span>
+      </div>
+      <div class="mm-grid">
+        <div class="mm-stack">
+          <section class="mm-panel">
+            <h2>宣教主题</h2>
+            <p class="mm-sub">
+              先在图文知识库准备相关资料，再描述目标受众与主题。
+            </p>
+            <form id="mm-plan-form">
+              <label
+                >主题与受众<input
+                  id="mm-topic"
+                  maxlength="300"
+                  required
+                  placeholder="例如：面向门诊患者的正确洗手宣教" /></label
+              ><button id="mm-make-plan" class="mm-btn primary">
+                根据资料生成脚本
+              </button>
+            </form>
+            <label
+              >继续已有脚本<select id="mm-plans">
+                <option value="">选择已有脚本</option>
+              </select></label
+            >
+            <div id="mm-education-status" class="mm-status" role="status"></div>
+          </section>
+          <section id="mm-plan-editor" class="mm-panel" hidden>
+            <h2>核对宣教内容</h2>
+            <span id="mm-plan-state" class="mm-pill warn"></span
+            ><label>标题<input id="mm-plan-title" maxlength="60" /></label
+            ><label
+              >完整旁白<textarea
+                id="mm-script"
+                rows="8"
+                maxlength="1200"
+              ></textarea></label
+            ><label
+              >画面文字要点（每行一项，最多 6 项，每项 80 字）<textarea
+                id="mm-points"
+                rows="5"
+              ></textarea></label
+            ><label
+              >辅助画面描述<textarea
+                id="mm-visual"
+                rows="3"
+                maxlength="1500"
+              ></textarea></label
+            ><button id="mm-confirm-plan" class="mm-btn primary">
+              确认这版内容
+            </button>
+            <details>
+              <summary>查看脚本依据</summary>
+              <div id="mm-plan-sources"></div>
+            </details>
+          </section>
+        </div>
+        <div class="mm-stack">
+          <section class="mm-panel">
+            <h2>制作媒体</h2>
+            <p class="mm-sub">
+              海报配图由模型生成，中文内容由本地排版；视频保留完整旁白，画面展示固定文字要点。
+            </p>
+            <div class="mm-actions">
+              <button class="mm-btn" data-render="poster">生成宣教海报</button
+              ><button class="mm-btn" data-render="audio">生成语音旁白</button>
+            </div>
+            <label
+              >视频形式<select id="mm-video-mode">
+                <option value="slides">图文合成视频（海报 + 旁白）</option>
+                <option value="generated">文生视频 + 旁白</option>
+                <option value="image_generated">图生视频 + 旁白</option>
+                <option value="uploaded">上传短片 + 旁白</option>
+              </select></label
+            ><label id="mm-render-input-label" hidden
+              >参考图片或短片<input id="mm-render-input" type="file" /></label
+            ><button class="mm-btn primary" data-render="video">
+              生成宣教视频
+            </button>
+          </section>
+          <section class="mm-panel">
+            <div class="mm-actions">
+              <h2>生成记录</h2>
+              <button id="mm-refresh-jobs" class="mm-btn">刷新列表</button>
+            </div>
+            <p class="mm-sub">
+              页面关闭后任务记录仍会保留。云端短片点击“刷新进度”继续查询。
+            </p>
+            <div id="mm-job-list"></div>
+          </section>
+        </div>
+      </div>
+      <div id="mm-config" class="mm-config"></div>
+    </div>
+    <script src="../js/api.js"></script>
+    <script src="../js/layout.js"></script>
+    <script src="../js/mm-common.js"></script>
+    <script src="../js/mm-education.js"></script>
+    <script src="../js/mm-navigation.js"></script>
+  </body>
+</html>

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>图文知识库 · 仁心医院</title>
+    <link rel="stylesheet" href="../css/style.css" />
+    <link rel="stylesheet" href="../css/multimodal.css" />
+  </head>
+  <body class="mm-page" data-page="mm_knowledge">
+    <div class="page-root">
+      <section class="mm-hero">
+        <div>
+          <span class="mm-eyebrow">仁心医院 / 多模态辅助</span>
+          <h1>让每一条回答都有出处</h1>
+          <p>
+            把图片、扫描文档和文字资料整理成可检索的知识，回答可以追溯到原页。
+          </p>
+        </div>
+        <div class="mm-number" aria-hidden="true">15</div>
+      </section>
+      <div class="mm-steps">
+        <span>01 · 上传图文</span><span>02 · 核对并向量化</span
+        ><span>03 · 提问与查看来源</span>
+      </div>
+      <div class="mm-grid">
+        <div class="mm-stack">
+          <section class="mm-panel">
+            <h2>添加图文资料</h2>
+            <p class="mm-sub">
+              支持 PNG / JPG / WEBP / PDF / TXT / MD。单个文件 20 MB 以内，PDF
+              最多 12 页。仅供当前账号检索。
+            </p>
+            <form id="mm-knowledge-upload" class="mm-upload">
+              <label
+                >选择资料<input
+                  id="mm-file"
+                  type="file"
+                  accept=".png,.jpg,.jpeg,.webp,.pdf,.txt,.md"
+                  required /></label
+              ><button id="mm-extract" class="mm-btn primary">
+                读取并核对内容
+              </button>
+            </form>
+            <div id="mm-knowledge-status" class="mm-status" role="status"></div>
+          </section>
+          <section class="mm-panel">
+            <div class="mm-actions">
+              <h2>资料列表</h2>
+              <button id="mm-refresh" class="mm-btn">刷新列表</button>
+            </div>
+            <p class="mm-sub">点击文件查看逐页正文、原图和实际切分片段。</p>
+            <div id="mm-document-list" class="mm-list"></div>
+          </section>
+        </div>
+        <section class="mm-panel">
+          <h2>根据资料提问</h2>
+          <p class="mm-sub">
+            回答附引用片段和原页。资料未完成向量化前不会参与检索。
+          </p>
+          <div id="mm-chat"></div>
+        </section>
+      </div>
+      <div id="mm-config" class="mm-config"></div>
+    </div>
+    <script src="../js/api.js"></script>
+    <script src="../js/layout.js"></script>
+    <script src="../js/mm-common.js"></script>
+    <script src="../js/mm-knowledge.js"></script>
+    <script src="../js/mm-navigation.js"></script>
+  </body>
+</html>

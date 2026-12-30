@@ -1,0 +1,131 @@
+/* Business workspaces: warm neutral surfaces, teal actions, consistent div dialogs. */
+.business-page { --blue:#167d83; --blue-soft:#e8f6f4; --navy:#193b46; --ink:#284653; --muted:#778b94; --line:#e2e9ec; --shadow:0 6px 24px #163a4605; background:#f4f7f9; }
+.business-page .content { max-width:1680px; padding:32px 38px 48px; }
+.business-page .page-header h1 { font-size:28px; letter-spacing:.5px; }
+.business-page .page-intro { line-height:1.8; font-size:13px; }
+.business-page .eyebrow { font-size:10px; letter-spacing:1.8px; color:#739195; margin-bottom:10px; }
+.business-page .panel, .business-page .metric-card { border-radius:15px; }
+.business-page .metric-card { position:relative; padding:22px 24px; min-height:140px; overflow:hidden; }
+.business-page .metric-card::after { content:""; position:absolute; width:65px; height:65px; border-radius:22px; background:#edf7f4; right:-18px; top:-18px; transform:rotate(15deg); }
+.business-page .metric-label { color:#6b808b; font-size:12px; }
+.business-page .metric-value { font-size:30px; letter-spacing:-.5px; margin-top:12px; }
+.business-page .metric-card:nth-child(2)::after { background:#ebf2fc; }
+.business-page .metric-card:nth-child(3)::after { background:#fff3e3; }
+.business-page .metric-card:nth-child(4)::after { background:#f1edfa; }
+.business-page .metric-card.metric-clickable { cursor:pointer; transition:box-shadow .15s, transform .15s; }
+.business-page .metric-card.metric-clickable:hover { box-shadow:0 8px 28px #163a4612; transform:translateY(-2px); }
+.business-page .metric-card.metric-clickable:focus-visible { outline:2px solid var(--blue); outline-offset:2px; }
+.business-page .metric-card.metric-clickable .metric-label::after { content:" ↗"; color:#167d83; font-size:11px; }
+.business-page .registry-panel { padding:24px 0 0; }
+.business-page .registry-panel > .panel-title, .business-page .registry-panel > .toolbar { padding:0 24px; }
+.business-page .panel-title h2 { font-size:16px; }
+.business-page .business-status { min-height:26px; margin:-8px 0 14px; font-size:12px; color:#7f929b; line-height:1.6; }
+.business-page .business-status.is-error { padding:12px 16px; color:#a93e3e; background:#fff0ed; border-radius:9px; }
+.business-page .btn { border-radius:8px; font-size:12px; min-height:38px; padding:9px 16px; font-weight:600; }
+.business-page .btn-primary { background:#167d83; box-shadow:0 4px 10px #167d8315; }
+.business-page .btn-primary:hover { background:#11656b; }
+.business-page .btn-secondary { border-color:#dce6e9; color:#4c6977; }
+.business-page .btn-quiet { background:#f2f6f7; color:#637c86; }
+.business-page .btn-danger { background:#b74d4d; }
+.business-page button:disabled { opacity:.45; cursor:not-allowed; }
+.business-page .action-group { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
+.business-page .toolbar { gap:10px; margin-bottom:22px; }
+.business-page .search-box { flex:1; max-width:340px; }
+.business-page .toolbar .search-box input { min-width:0; width:100%; }
+.business-page .toolbar select { min-width:160px; max-width:210px; }
+.business-page input,.business-page textarea,.business-page select { padding:11px 12px; border-color:#dce5e8; border-radius:8px; font-size:13px; background:#fcfdfd; }
+.business-page input:focus,.business-page textarea:focus,.business-page select:focus { border-color:#50a7a4; box-shadow:0 0 0 3px #167d8310; }
+.business-page .table-scroll { max-width:100%; }
+.business-page th { background:#f7f9fb; color:#82939c; font-size:11px; padding:15px 20px; font-weight:500; }
+.business-page td { padding:18px 20px; vertical-align:middle; color:#405b69; font-size:12px; }
+.business-page tbody tr:last-child td { border-bottom:0; }
+.business-page tbody tr:hover { background:#f6fbfa; }
+.business-page .cell-text { display:block; max-width:270px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.business-page .row-actions { min-width:155px; }
+.business-page .row-actions .action-group { gap:12px; flex-wrap:nowrap; }
+.business-page .row-button { background:none; padding:5px 0; border:0; color:#197e83; font-size:12px; white-space:nowrap; cursor:pointer; }
+.business-page .row-button:hover { text-decoration:underline; }
+.business-page .row-button.danger { color:#b46d6d; }
+.business-page .tag { border-radius:20px; font-size:10px; padding:5px 10px; }
+.business-page .pagination { display:flex; align-items:center; justify-content:flex-end; gap:10px; padding:18px 24px; border-top:1px solid var(--line); }
+.business-page .pagination .muted { margin-right:auto; }
+.business-page .empty { padding:60px 20px; line-height:1.9; background:linear-gradient(#fff,#fafcfb); }
+.business-page .quick-links { display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:14px; }
+.business-page .quick-link { display:flex; flex-direction:column; gap:12px; padding:20px; border:1px solid #e5ecee; background:#fcfdfd; border-radius:12px; }
+.business-page .quick-link:hover { border-color:#7fbbb6; background:#f2faf8; }
+.business-page .quick-link strong { font-size:14px; font-weight:600; color:#286775; }
+.business-page .quick-link span { color:#84959b; font-size:12px; }
+.business-page .detail-heading { margin:24px 0 16px; font-size:15px; color:#254b58; }
+.business-page .panel > .detail-heading:first-child { margin-top:0; }
+.business-page .bar-item { margin:14px 0; }
+.business-page .bar-item .stat-row { background:none; padding:7px 0; font-size:12px; }
+.business-page .bar-track { height:8px; background:#eff4f5; border-radius:6px; overflow:hidden; }
+.business-page .bar-track span { height:100%; display:block; background:linear-gradient(90deg,#4ba8a2,#8bc8b9); border-radius:6px; }
+.business-page .ward-cards { display:grid; gap:20px; padding:0 24px 24px; }
+.business-page .ward-card { border:1px solid #e2eaed; border-radius:12px; padding:20px; background:#fff; }
+.business-page .ward-card .panel-title { margin-bottom:10px; }
+.business-page .ward-card .bed-grid { margin-top:20px; grid-template-columns:repeat(auto-fill,minmax(110px,1fr)); gap:12px; }
+.business-page .bed { border-radius:10px; padding:16px 8px; display:flex; flex-direction:column; gap:7px; align-items:center; min-height:100px; cursor:pointer; }
+.business-page .bed.available { border-color:#d4e9e1; background:#f4fbf8; color:#398a76; }
+.business-page .bed.occupied { border-color:#e5e1f2; background:#f6f4fc; color:#8070a6; }
+.business-page .bed:hover { outline:2px solid #88bcb5; outline-offset:2px; }
+.business-page .bed-icon { font-size:24px; line-height:1; }
+.business-page .modal-layer { position:fixed; inset:0; background:#132f4866; backdrop-filter:blur(4px); z-index:1000; display:flex; align-items:center; justify-content:center; padding:24px; }
+.business-page .business-dialog { display:flex; flex-direction:column; width:min(760px,100%); max-height:calc(100dvh - 48px); border-radius:18px; background:white; box-shadow:0 24px 100px #102c4840; outline:0; overflow:hidden; }
+.business-page .dialog-header { display:flex; justify-content:space-between; align-items:center; padding:22px 28px; border-bottom:1px solid var(--line); flex-shrink:0; }
+.business-page .dialog-header h2 { font-size:19px; color:#254858; margin:0; }
+.business-page .dialog-close { width:32px; height:32px; border:0; border-radius:8px; background:#f1f5f7; color:#6d838f; font-size:23px; line-height:1; }
+.business-page .dialog-body { padding:26px 28px; overflow-y:auto; min-height:90px; }
+.business-page .dialog-form { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:20px; }
+.business-page .dialog-form .field { gap:9px; }
+.business-page .dialog-form label { color:#536f7b; font-weight:500; font-size:12px; }
+.business-page .dialog-form textarea { min-height:100px; line-height:1.8; }
+.business-page .full { grid-column:1 / -1; }
+.business-page .dialog-footer { display:flex; justify-content:flex-end; gap:10px; padding:18px 28px; background:#fafcfc; border-top:1px solid var(--line); flex-shrink:0; }
+.business-page .dialog-error { margin:0 28px 16px; padding:12px; border-radius:8px; background:#fff1ef; color:#a64b44; line-height:1.7; font-size:13px; }
+.business-page .detail-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); margin:0; gap:20px; }
+.business-page .detail-grid dt { font-size:12px; color:#8b9ca4; margin-bottom:9px; }
+.business-page .detail-grid dd { margin:0; color:#365866; white-space:pre-wrap; overflow-wrap:anywhere; line-height:1.9; }
+.business-page .confirm-copy { font-size:14px; line-height:1.9; color:#526e7a; margin:0; }
+.modal-open { overflow:hidden; }
+.business-page .toast { z-index:1200; border-radius:10px; background:#1d5057; }
+.business-page .sr-only { position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+.business-page .scope-banner { display:flex; align-items:center; gap:18px; padding:18px 22px; margin-bottom:20px; border:1px solid #d6e9e6; border-radius:12px; background:linear-gradient(100deg,#eaf6f3,#f7fbfc); color:#38756f; }
+.business-page .scope-banner span { color:#6d8a8c; font-size:12px; line-height:1.8; }
+.business-page .section-warning { padding:14px 16px; border-radius:9px; background:#fff5e9; color:#986738; font-size:13px; line-height:1.8; }
+.business-page .queue-notice { display:flex; align-items:center; flex-wrap:wrap; gap:12px; margin:0 24px 20px; padding:14px 16px; border-radius:9px; background:#fff5e9; color:#986738; font-size:12px; line-height:1.8; }
+.business-page .report-link { display:inline-block; margin-top:18px; color:#258481; font-size:12px; }
+.business-page .work-item { display:flex; justify-content:space-between; align-items:center; gap:16px; padding:18px 0; border-bottom:1px solid #eaf0f2; font-size:13px; }
+.business-page .work-item:last-child { border-bottom:0; }
+.business-page a.work-item:hover { color:#167d83; }
+.business-page .inspection-toolbar { margin-top:22px; }
+.business-page .inspection-toolbar input { flex:1; min-width:0; max-width:380px; }
+.business-page .module-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:14px; }
+.business-page .module-card { min-height:135px; transition:background .15s,border-color .15s; }
+.business-page .module-card .module-state { color:#258481; font-size:11px; margin-top:auto; }
+.business-page .module-card[aria-disabled="true"] { opacity:.6; }
+.business-page .model-name { font-size:18px; font-weight:600; overflow-wrap:anywhere; }
+.business-page .tool-directory { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:14px; margin-top:22px; }
+.business-page .tool-card { padding:18px; border:1px solid #e4ecef; border-radius:10px; background:#f9fbfc; overflow-wrap:anywhere; }
+.business-page .tool-card strong { font-size:12px; color:#41767c; }
+.business-page .tool-card p { line-height:1.8; margin-bottom:0; }
+.business-page .detail-grid .detail-grid { padding-left:16px; margin-top:12px; border-left:2px solid #dfedeb; }
+.business-page [hidden] { display:none!important; }
+.business-page button:focus-visible,.business-page a:focus-visible { outline:3px solid #76bcb6; outline-offset:3px; }
+@media(max-width:1150px) { .business-page .content { padding:26px; } .business-page th,.business-page td { padding:15px 14px; } }
+@media(max-width:780px) {
+ .business-page .content { padding:20px 14px; } .business-page .page-header h1 { font-size:24px; }
+ .business-page .metric-grid { gap:10px; } .business-page .metric-card { padding:18px; min-height:125px; } .business-page .metric-value { font-size:25px; }
+ .business-page .toolbar .search-box { max-width:none; flex-basis:100%; }
+ .business-page .toolbar select { flex:1; min-width:0; }
+ .business-page .registry-panel > .panel-title,.business-page .registry-panel > .toolbar { padding:0 16px; }
+ .business-page .pagination { padding:16px; flex-wrap:wrap; } .business-page .pagination .muted { flex-basis:100%; }
+ .business-page .modal-layer { padding:12px; }
+ .business-page .business-dialog { max-height:calc(100dvh - 24px); border-radius:14px; }
+ .business-page .dialog-form,.business-page .detail-grid { grid-template-columns:1fr; }
+ .business-page .dialog-header,.business-page .dialog-body { padding:20px; } .business-page .dialog-footer { padding:16px 20px; }
+ .business-page .ward-cards { padding:0 14px 14px; }
+ .business-page .scope-banner { align-items:flex-start; flex-direction:column; gap:8px; }
+ .business-page .module-grid,.business-page .tool-directory { grid-template-columns:1fr; }
+ .business-page .inspection-toolbar input { flex-basis:100%; max-width:none; }
+}

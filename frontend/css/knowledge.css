@@ -1,0 +1,39 @@
+.knowledge-library { margin:0 0 28px; padding:26px; border:1px solid #dfe8ee; border-radius:18px; background:#fff; }
+.knowledge-heading,.knowledge-list-heading,.knowledge-file,.knowledge-pager,.knowledge-dialog-header { display:flex; justify-content:space-between; align-items:center; gap:16px; }
+.knowledge-heading h2 { margin:5px 0 8px; font-size:21px; color:#214a57; }
+.knowledge-upload-layout { display:grid; grid-template-columns:1.2fr 1fr; gap:24px; margin:20px 0; }
+.knowledge-upload-layout form { padding:20px; background:#f4f9fa; border:1px dashed #b6d4d8; border-radius:12px; }
+.knowledge-library label { display:block; font-size:13px; color:#365764; }
+.knowledge-library input { width:100%; min-width:0; margin:8px 0; padding:10px; border:1px solid #d7e4e9; border-radius:8px; background:#fff; }
+.knowledge-library input[type=file] { max-width:100%; font-size:12px; }
+.knowledge-library summary { cursor:pointer; font-size:12px; color:#537684; margin:10px 0; }
+.knowledge-options { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+.knowledge-intro { padding:20px; align-self:center; font-size:14px; line-height:1.8; color:#446673; overflow-wrap:anywhere; }
+.knowledge-intro strong { color:#214a57; font-size:17px; }
+#knowledge-status { font-size:13px; color:#167d83; padding:12px 14px; background:#f1f9f8; border-radius:8px; line-height:1.8; }
+#knowledge-status.error,.knowledge-error { color:#aa4747; background:#fff4f2; }
+.knowledge-list-heading { margin:18px 0 8px; }
+.knowledge-list-heading label { display:flex; align-items:center; gap:10px; white-space:nowrap; }
+.knowledge-file { padding:16px 0; border-bottom:1px solid #e7edf0; }
+.knowledge-file-info { min-width:0; flex:1; }
+.knowledge-filename { display:block; text-align:left; border:0; background:none; color:#136d80; font-size:14px; font-weight:600; padding:0; cursor:pointer; overflow-wrap:anywhere; }
+.knowledge-filename:hover { text-decoration:underline; }
+.knowledge-file-actions { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+.knowledge-state { font-size:12px; color:#5a7482; background:#eef3f6; padding:5px 10px; border-radius:20px; }
+.knowledge-state.ready { color:#217655; background:#eaf7ef; }.knowledge-state.failed { color:#aa4747; background:#fff0eb; }
+.knowledge-state.processing { color:#94701f; background:#fff8df; }
+.knowledge-pager { justify-content:flex-end; margin-top:16px; flex-wrap:wrap; }
+.knowledge-library button:disabled { opacity:.5; cursor:not-allowed; }
+.knowledge-modal-open { overflow:hidden; }
+.knowledge-modal { position:fixed; inset:0; z-index:300; background:#16324280; padding:28px; display:flex; align-items:center; justify-content:center; }
+.knowledge-dialog { background:#fff; width:min(900px,100%); max-height:90dvh; border-radius:18px; display:flex; flex-direction:column; box-shadow:0 24px 80px #142c3b33; overflow:hidden; }
+.knowledge-dialog-header { padding:22px 26px; border-bottom:1px solid #e7edf0; }
+.knowledge-dialog-header h2 { font-size:18px; overflow-wrap:anywhere; min-width:0; }
+.knowledge-dialog-header button { flex-shrink:0; }
+.knowledge-chunks { padding:20px 26px; overflow-y:auto; min-height:0; }
+.knowledge-chunk { margin:14px 0; padding:18px; border:1px solid #dfe9ed; background:#fafcfd; border-radius:12px; }
+.knowledge-chunk h3 { color:#2d697a; font-size:13px; margin:0 0 10px; }
+.knowledge-content { color:#334f5b; font-size:14px; white-space:pre-wrap; overflow-wrap:anywhere; line-height:1.9; margin:0; }
+.knowledge-dialog > .knowledge-pager { padding:16px 26px; border-top:1px solid #e7edf0; margin:0; }
+.knowledge-error { padding:8px; border-radius:6px; font-size:12px; line-height:1.8; }
+@media(max-width:780px) { .knowledge-library {padding:16px;} .knowledge-upload-layout {grid-template-columns:1fr;gap:8px;} .knowledge-heading,.knowledge-list-heading,.knowledge-file {align-items:flex-start;flex-direction:column;} .knowledge-list-heading label {width:100%;} .knowledge-intro {padding:8px;} .knowledge-modal {padding:12px;} .knowledge-dialog {max-height:94dvh;} .knowledge-chunks,.knowledge-dialog-header {padding:16px;} }
